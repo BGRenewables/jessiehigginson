@@ -282,7 +282,7 @@
   document.querySelector('.menu-btn').onclick = () => { const o = document.body.classList.toggle('menu-open'); document.querySelector('.menu-btn').setAttribute('aria-expanded', o); };
   document.addEventListener('click', e => { if (!e.target.closest('.has-sub')) document.querySelectorAll('#nav li.open').forEach(x => x.classList.remove('open')); });
   const header = document.querySelector('.site-header'), top = document.querySelector('.to-top');
-  addEventListener('scroll', () => { header.classList.toggle('scrolled', scrollY > 30); top.classList.toggle('show', scrollY > 700); }, { passive: true });
+  addEventListener('scroll', () => { header.classList.toggle('scrolled', header.classList.contains('scrolled') ? scrollY > 5 : scrollY > 60 && document.documentElement.scrollHeight - innerHeight > 150); top.classList.toggle('show', scrollY > 700); }, { passive: true });
   top.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
   addEventListener('hashchange', () => { route(); scrollTo({ top: 0 }); });
 
