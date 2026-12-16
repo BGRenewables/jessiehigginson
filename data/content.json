@@ -1,0 +1,970 @@
+{
+  "site": {
+    "title": "Jessie Higginson",
+    "tagline": "Contemporary Ceramics. Screen-printing. Designer-maker.",
+    "description": "Jessie Higginson. Contemporary Ceramics. Screen-printing. Designer-maker.",
+    "location": "Penryn, Cornwall",
+    "phone": "+44 (0)7813 811808",
+    "email": "",
+    "instagram": "http://instagram.com/jessiehigginsoncreative",
+    "footer": "© Jessie Higginson {year}",
+    "formEndpoint": "",
+    "accent": "#1f1f1f",
+    "background": "#ffffff",
+    "text": "#4a4a4a",
+    "font": "Jost",
+    "animations": true
+  },
+  "home": {
+    "heroImage": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/8c09d215-da1d-4606-85e8-9b706f69c72a/Detail+from+%27Pause+and+Flow%27+2026.",
+    "heroCaption": "Detail from 'Pause and Flow', 2026",
+    "intro": "",
+    "showSections": true
+  },
+  "nav": [
+    {
+      "label": "current work",
+      "page": "current-work"
+    },
+    {
+      "label": "portfolio",
+      "children": [
+        "constructions",
+        "currentscreenprints",
+        "commissions",
+        "printmakingrca",
+        "new-page-2",
+        "ceramicswhiteware",
+        "ceramicsearly-work-1",
+        "higgbunn-1"
+      ]
+    },
+    {
+      "label": "about",
+      "page": "about-1"
+    },
+    {
+      "label": "blog",
+      "page": "blog"
+    },
+    {
+      "label": "contact",
+      "page": "contact"
+    }
+  ],
+  "pages": {
+    "current-work": {
+      "id": "current-work",
+      "type": "gallery",
+      "title": "current work",
+      "intro": "",
+      "layout": "stack",
+      "items": [
+        {
+          "id": "icff9da08",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/8c09d215-da1d-4606-85e8-9b706f69c72a/Detail+from+%27Pause+and+Flow%27+2026.",
+          "title": "Pause and Flow (detail)",
+          "caption": "Detail from 'Pause and Flow', 2026.",
+          "year": "2026",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i81c910e6",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1734611776958-LF8QPR26DIQ5R9TA4MG6/IMG_8520+copy.jpg",
+          "title": "Print and stitch collage",
+          "caption": "Print and stitch collage, 2024.",
+          "year": "2024",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i72bd8e34",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1734611792450-6DL01AUYJXF135YUHSRM/IMG_8498+copy.jpg",
+          "title": "Print and stitch collage",
+          "caption": "Print and stitch collage, 2024.",
+          "year": "2024",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i22685c4d",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1734611827615-UKEBW37DSOF66HM5YVOW/IMG_8299+copy.jpg",
+          "title": "Print and stitch collage",
+          "caption": "Print and stitch collage, 2024.",
+          "year": "2024",
+          "tags": [],
+          "status": ""
+        }
+      ]
+    },
+    "constructions": {
+      "id": "constructions",
+      "type": "gallery",
+      "title": "constructions",
+      "intro": "",
+      "layout": "masonry",
+      "items": [
+        {
+          "id": "i9feb330a",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1636986515441-4CAM6HLCX43ZSE4DRWSK/JessieHigginson_ConstructedLineSeries.jpeg",
+          "title": "Constructed Line 3 and 1",
+          "caption": "",
+          "year": "",
+          "tags": [
+            "Constructed Line"
+          ],
+          "status": ""
+        },
+        {
+          "id": "i6f698441",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1636986569565-RB6XZECJG70VDZ7NRUIU/JessieHigginson_detail_ConstructedLine1.jpeg",
+          "title": "Constructed Line 1 (detail)",
+          "caption": "",
+          "year": "",
+          "tags": [
+            "Constructed Line"
+          ],
+          "status": ""
+        },
+        {
+          "id": "i32acbe1b",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1636986601020-PLLAYB7EDB1EZQL86PGM/JessieHigginson_4.jpeg",
+          "title": "Constructed Line 2",
+          "caption": "",
+          "year": "",
+          "tags": [
+            "Constructed Line"
+          ],
+          "status": ""
+        },
+        {
+          "id": "ifb607562",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1636986635128-P3PSMBBZ624OEJOI434H/JessieHigginson_detail_ConstrucedLine3.jpeg",
+          "title": "Constructed Line 3 (detail)",
+          "caption": "",
+          "year": "",
+          "tags": [
+            "Constructed Line"
+          ],
+          "status": ""
+        },
+        {
+          "id": "i2e4c6b09",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1636987248757-ZM26U9R17DZXTEDBF6NS/GW_MLL_JH05_OliverUdy_sml.jpg",
+          "title": "Constructed Line 1 (detail)",
+          "caption": "",
+          "year": "",
+          "tags": [
+            "Constructed Line"
+          ],
+          "status": ""
+        },
+        {
+          "id": "icdbe7f32",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1636987322458-M8JS4DZZ9O6Y4U07T209/GW_MLL_JH04_OliverUdy_sml.jpg",
+          "title": "Constructed Line 3 (detail)",
+          "caption": "",
+          "year": "",
+          "tags": [
+            "Constructed Line"
+          ],
+          "status": ""
+        },
+        {
+          "id": "i0ee0b3ae",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1636986762616-QTRH9I67KEV71KUET1FX/ConstructedLineSeries2021_detail1.jpg",
+          "title": "Constructed Line 3 and 1",
+          "caption": "",
+          "year": "",
+          "tags": [
+            "Constructed Line"
+          ],
+          "status": ""
+        },
+        {
+          "id": "i48609a3d",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1636987662189-9ALE50ULVCS7HVGU26CR/GW_MLL_JH07_OliverUdy_sml.jpg",
+          "title": "Constructed Line 2 (detail)",
+          "caption": "",
+          "year": "",
+          "tags": [
+            "Constructed Line"
+          ],
+          "status": ""
+        }
+      ]
+    },
+    "currentscreenprints": {
+      "id": "currentscreenprints",
+      "type": "gallery",
+      "title": "screenprints",
+      "intro": "",
+      "layout": "stack",
+      "items": [
+        {
+          "id": "i76b61e1a",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/24f5cfb1-ebcb-4be7-9224-c75034b9eaa1/JH_Interplay7_LowRes.jpeg",
+          "title": "Interplay 7",
+          "caption": "Mixed media screen-print and acrylic paint on Canson Conservation Board 2400gsm. 1/1, 60 x 60cm, beech frame. 2021.",
+          "year": "2021",
+          "tags": [
+            "Interplay"
+          ],
+          "status": ""
+        },
+        {
+          "id": "ibbe4b4ce",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1614005193574-WUKICLSW5FIR02QHNHLG/Interplay3_frontpage.jpg",
+          "title": "Interplay 3",
+          "caption": "Multi-layer screen-print on Canson Conservation Board, 2400gsm. 1/1 (unique print), 60 x 60cm. 2020. POA.",
+          "year": "2020",
+          "tags": [
+            "Interplay"
+          ],
+          "status": "available"
+        },
+        {
+          "id": "i5a08de45",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/0ddcd158-1376-4cd2-964e-04c8440f49ab/Interplay6.jpg",
+          "title": "Interplay 6",
+          "caption": "Screen-printed collage on Canson Conservation Board 2400gsm. 1/1, 60 x 60cm, beech frame. 2021.",
+          "year": "2021",
+          "tags": [
+            "Interplay"
+          ],
+          "status": ""
+        },
+        {
+          "id": "i87f115b3",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/fd7a9be5-0f71-40c0-baa0-8be7c1cae015/JH_Interplay1_LowRes.jpeg",
+          "title": "Interplay 1",
+          "caption": "Multi-layer screen-print on Canson Conservation Board, 2400gsm. 1/1 (unique print), 60 x 60cm. 2019. POA.",
+          "year": "2019",
+          "tags": [
+            "Interplay"
+          ],
+          "status": "available"
+        },
+        {
+          "id": "ifc9e4bd7",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/d2834211-4dcb-4445-83b0-d37ac4917bf1/Interplay5.jpg",
+          "title": "Interplay 5",
+          "caption": "Mixed media screen-print and acrylic paint on Canson Conservation Board 2400gsm. 1/1, 60 x 60cm, beech frame. 2021.",
+          "year": "2021",
+          "tags": [
+            "Interplay"
+          ],
+          "status": ""
+        }
+      ]
+    },
+    "commissions": {
+      "id": "commissions",
+      "type": "gallery",
+      "title": "printmaking",
+      "intro": "",
+      "layout": "grid",
+      "items": [
+        {
+          "id": "i05033c5c",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486637401870-PLEWSCIK0J8EEUNKZY5H/CharityAuctionCollage2015_LR.jpg",
+          "title": "Screen-print collage",
+          "caption": "Screen-print collage, for charity art auction, 2015.",
+          "year": "2015",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "ic830c862",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486637466144-C32KOH3IKASNDMLZK8QX/print2LR.jpg",
+          "title": "Screen-print collage (detail)",
+          "caption": "Detail, Screen-print collage, for charity art auction, 2015.",
+          "year": "2015",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "if8d9c9d1",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487853201109-VMEE7P9L214NGBJIN8E5/OpuswebsiteBanners2_LR3.jpg",
+          "title": "Website banners",
+          "caption": "Website banners for private commission, layered animation. 2008.",
+          "year": "2008",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i8cf40c73",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486637518332-47AGIKFNA62XQYEXVWEW/Opus_Foliageseries_4_LR.jpg",
+          "title": "Foliage Series",
+          "caption": "'Foliage Series' screen-print, private commission, 2007.",
+          "year": "2007",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i2baedaa3",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486637574553-J194LMCOYEM14GYK47J2/Opus_Foliageseries_3_LR.jpg",
+          "title": "Foliage Series (detail)",
+          "caption": "Detail from 'Foliage Series' screen-print, private commission, 2007.",
+          "year": "2007",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "if5f2d89b",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486637642802-IEXHDQ2H1HQNRJ1F540Y/image-asset.jpeg",
+          "title": "Foliage Series (detail)",
+          "caption": "Detail from 'Foliage Series' screen-print, private commission, 2007.",
+          "year": "2007",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "ia3053152",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487685831291-UREPRQZ5Y1SXC3U1UJ9R/foliagedetail_3_final_LR.jpg",
+          "title": "Foliage Series (detail)",
+          "caption": "Detail from 'Foliage Series' screen-print, private commission, 2007.",
+          "year": "2007",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i2913e9cf",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487685999057-CJQTBH3B89UE75QB3SI7/FOLIAGEDETAIL_1_final3_LR.jpg",
+          "title": "Foliage Series (detail)",
+          "caption": "Detail from 'Foliage Series' screen-print, private commission, 2007.",
+          "year": "2007",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i3c30237d",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487687849989-6WLRDMPFGH3FQR1BD8HR/2004_colour1_final_LR.jpg",
+          "title": "Peppery Planting (detail)",
+          "caption": "Detail from 'Peppery Planting', 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        }
+      ]
+    },
+    "printmakingrca": {
+      "id": "printmakingrca",
+      "type": "gallery",
+      "title": "printmaking - RCA",
+      "intro": "",
+      "layout": "grid",
+      "items": [
+        {
+          "id": "ie13b7bcf",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486633224361-LGBHADMNSPODTKNG8MB7/TheBattle_LRruth.jpg",
+          "title": "The Battle",
+          "caption": "'The Battle', screen-print, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "ifd29bd11",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486714846915-1W9B4J6WHC28NYZYIKG1/battle_detail3.jpg",
+          "title": "The Battle (detail)",
+          "caption": "Detail from 'The Battle', screen-print, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i084fbb60",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486714895912-109E37HYQ606T87AKGSV/Battle_detail2.jpg",
+          "title": "The Battle (detail)",
+          "caption": "Detail from 'The Battle', screen-print, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i7653f9a4",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487685569400-H1PJF7WYQF5YK09568B6/PeakB_1_final_LR.jpg",
+          "title": "Peak Bagging",
+          "caption": "'Peak Bagging', screen-print, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i7b4dc5f6",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487714354579-NK6MNS2VV3GYEJR578OA/PEAKB_5_LR.jpg",
+          "title": "Peak Bagging (detail)",
+          "caption": "Detail from 'Peak Bagging', screen-print, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "idc061aa1",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487685701914-9GK4NLTCMBRHDEE9OJCG/PeakB_2_final_LR.jpg",
+          "title": "Peak Bagging (detail)",
+          "caption": "Detail from 'Peak Bagging', screen-print, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        }
+      ]
+    },
+    "new-page-2": {
+      "id": "new-page-2",
+      "type": "gallery",
+      "title": "Ceramics and Printmaking - RCA",
+      "intro": "",
+      "layout": "grid",
+      "items": [
+        {
+          "id": "i03884599",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486588901137-L3DKYVI4XSYYGZ9VEHOU/jessieshow2.jpg",
+          "title": "Around The Point",
+          "caption": "'Around The Point', multi-fired 3 tile panel, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i1137121b",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486588971098-HZJCE6JKSRJGJOV9PTJV/jessieshow1.jpg",
+          "title": "Ode To Hill Walking",
+          "caption": "'Ode To Hill Walking', multi-fired 3 tile panel, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i6bf2c06f",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486589069482-M9TEWC9AELZRDEV9YH68/jessieshow3.jpg",
+          "title": "The Bush",
+          "caption": "'The Bush', multi-fired 3 tile panel, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i8a0e5842",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486588374404-MJZM58YRDGELUVFE7AYY/RCA_GiantBiscuitTile2.jpg",
+          "title": "Large un-fired, printed tile",
+          "caption": "Large un-fired, printed tile, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i9fd179a0",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486588728572-R55TFFT3J6M09ZYNZNJF/RCA_GiantBiscuitTile1.jpg",
+          "title": "Large un-fired, printed tile",
+          "caption": "Large un-fired, printed tile, 2004.",
+          "year": "2004",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i17c8affb",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487709372271-A7OWVHF3HBTDOV196WFV/Geometric3_LR.jpg",
+          "title": "Large multi-fired tile",
+          "caption": "Large multi-fired tile, 2003.",
+          "year": "2003",
+          "tags": [],
+          "status": ""
+        }
+      ]
+    },
+    "ceramicswhiteware": {
+      "id": "ceramicswhiteware",
+      "type": "gallery",
+      "title": "ceramics - whiteware",
+      "intro": "",
+      "layout": "grid",
+      "items": [
+        {
+          "id": "ic93d8342",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486589972968-GKJQWCT0I70UXMN7ZN42/weddingPlates_LR.jpg",
+          "title": "Private commissions",
+          "caption": "Private commissions, 2008.",
+          "year": "2008",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "if1fb283f",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486590083188-CK8IXS9K44ZVA03CRWD1/WeddingPlates2_LR.jpg",
+          "title": "Private commission (detail)",
+          "caption": "Detail, private commission, 2008.",
+          "year": "2008",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i65f12229",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486590128044-ZI3MASXKGSOYUGWL5DV4/WeddingPlates3_LR.jpg",
+          "title": "Private commission (detail)",
+          "caption": "Detail, private commission, 2008.",
+          "year": "2008",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i6c9153dc",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486590247407-SFY6BU5VXQJMWM55WJ36/Treeplates_nineset_cutLR.jpg",
+          "title": "Designs for a dinner service",
+          "caption": "Designs for a dinner service, private commission, 2006.",
+          "year": "2006",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i88f491b5",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486590726464-4DOPJE71R2T6FA4J569F/Jugs_LR.jpg",
+          "title": "Jugs",
+          "caption": "Private commission, 2005.",
+          "year": "2005",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "ib9183ef6",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486590784065-AKZ1MKCO6WJWC9ZQFKOV/mugs_LR.jpg",
+          "title": "Mugs",
+          "caption": "Private commission, 2005.",
+          "year": "2005",
+          "tags": [],
+          "status": ""
+        }
+      ]
+    },
+    "ceramicsearly-work-1": {
+      "id": "ceramicsearly-work-1",
+      "type": "gallery",
+      "title": "ceramics - early work",
+      "intro": "",
+      "layout": "masonry",
+      "items": [
+        {
+          "id": "i60cb58ba",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486592663714-QYZQJH7P96NN7F1JPYYR/Large_vessel_2002.JPG",
+          "title": "Large Vessel",
+          "caption": "Large Vessel, 2002.",
+          "year": "2002",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "ic55b758a",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486592715404-7YFMTEK0QE1N7LS4O65Q/Larage_vessel2_2002.JPG",
+          "title": "Large Vessel",
+          "caption": "Large Vessel, 2002.",
+          "year": "2002",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i17b3c3c0",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486593323414-VP5BLLWDRL2SU5ZMYF8M/Slim_vessel_2001.jpg",
+          "title": "Two Stepped Vessels",
+          "caption": "Two Stepped Vessels, 2001",
+          "year": "2001",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "ia69e324d",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486593138358-F3FI89F7B9GOP83DRUYO/Chunky_flat_vase2_2001_LR.jpg",
+          "title": "Chunky Flat Vase",
+          "caption": "Chunky Flat Vase 2000",
+          "year": "2000",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i03ed5583",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486592483963-3XQA4VM6P56HPW77DGBG/Huge_bowl_2001_LR.jpg",
+          "title": "Huge Bowl",
+          "caption": "Huge Bowl, 2000",
+          "year": "2000",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i4daa6d1d",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486592451612-AAGCU6KZBJLX0DYI408R/Large_platter_2002_LR.jpg",
+          "title": "Large Platter",
+          "caption": "Large Platter, 2000.",
+          "year": "2000",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "ib6a26471",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486592201881-YQ8KCGOETBSWAM25L8CY/Circular_vase_1999_LR.jpg",
+          "title": "Circular Vase",
+          "caption": "Circular Vase, 1999.",
+          "year": "1999",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i4852300c",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486592241565-MLS9Y1NTO0T72ZFR1A4K/Fat_rim_bowl_1999_LR.jpg",
+          "title": "Fat Rim Bowl",
+          "caption": "Fat Rim Bowl, 1999.",
+          "year": "1999",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i9c885767",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486591851193-0WQ2I5F7VB4USJKOJLUC/2_7TF_vases_1999_LR.jpg",
+          "title": "Two '7TF' Vases",
+          "caption": "Two '7TF' Vases, 1998",
+          "year": "1998",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i6347cb09",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486591712637-6A5ENG3Q35BYR25BJPDQ/Group_of_flat_vases_1998_LR.jpg",
+          "title": "Group of Flat Vases",
+          "caption": "Group of Flat Vases, 1998.",
+          "year": "1998",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i1668ed54",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486591586628-03CBYT2KM7XXE3NJKZO6/bottle_vases_1997_LR.jpg",
+          "title": "Group of Bottle Vases",
+          "caption": "Group of Bottle Vases, 1997.",
+          "year": "1997",
+          "tags": [],
+          "status": ""
+        },
+        {
+          "id": "i24141bab",
+          "src": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486591454012-ZWGP7ASOVW0QHP57GROJ/Group_of_tube_vases_1997_LR.jpg",
+          "title": "Group of Tube Vases",
+          "caption": "Group of Tube Vases, 1997.",
+          "year": "1997",
+          "tags": [],
+          "status": ""
+        }
+      ]
+    },
+    "higgbunn-1": {
+      "id": "higgbunn-1",
+      "type": "text",
+      "title": "higg+bunn",
+      "sections": [
+        {
+          "heading": "",
+          "image": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1486640773382-SBPD9X34LLTHJMQWPFA8/HiggBunn_backstampLR.jpg",
+          "body": "Higg+Bunn is a collaboration with Katie Bunnell. Katie is a ceramicist also based at Art Centre Penryn. Higg+Bunn was formed in 2008 when Jessie and Katie received funding from the Contemporary Craft Fellowship Scheme to explore underglaze ceramic tissue printing together."
+        },
+        {
+          "heading": "Current work, 2017",
+          "image": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487710338301-GZV1TTEE3111B6KJVHEZ/Big_Green_LR.jpg",
+          "body": "Jessie and Katie have been experimenting with pressing seaweed. Collecting locally a variety of types, then using their press to dry and flatten the seaweed, resulting in beautiful, delicate, biological detail. The resulting imagery will then be used as a starting point for design work, watch this space......."
+        },
+        {
+          "heading": "Burleigh project, 2013",
+          "image": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487713214525-X7ASRF53J7LW87I3AA9X/Burleigh_webpage_LR.jpg",
+          "body": "This project was undertaken by The Centre for Fine Print Research (CFPR) at University of the West of England, with the ceramics manufacturer Burleigh. The aim was to research combining digital print technologies with 18th century under-glaze ceramic tissue printing, exploring new ways of digitally engraving rollers, circumventing the lengthy and costly process of hand engraving. Jessie and Katie were among a group of artists invited to work with CFPR to create imagery using these processes."
+        },
+        {
+          "heading": "The Contemporary Craft Fellowship Scheme, 2008",
+          "image": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1487713022378-3VQYTU6QL0N9G88R3ZM7/CraftFellowship_webpage2_LR.jpg",
+          "body": "Jessie and Katie received funding from this pilot scheme for mid-career makers in the South West. The scheme was supported by Arts Council England, The Crafts Council, Arts Matrix and the Devon Guild of Craftsmen. Jessie and Katie undertook research into ceramic manufacturing for designer-makers in England, as well as explored working collaboratively."
+        }
+      ]
+    },
+    "about-1": {
+      "id": "about-1",
+      "type": "text",
+      "title": "about",
+      "sections": [
+        {
+          "heading": "",
+          "image": "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/00939cd4-69cb-4679-a107-bff38c7082f7/IMG_4690.jpg",
+          "body": "Jessie Higginson is an artist-maker, based in Penryn, Cornwall. Jessie works across the mediums of print, craft, painting and collage. Her recent work is focused on line, exploring line as texture, pattern and form. Her abstract prints, collages and constructions are process driven, often meditative, using repetitive slow techniques and the energy and order of repeated shape to give rhythm to a piece. Jessie works with multiple overlaid layers, using colour and line variation to describe volume and spatial depth, balancing overall composition with the joy of small tonal details. Recent constructions take Jessie’s printed line into a physical form, which mounted off the wall use shadow to add another layer of line drawing.\n\nFrom 1996 – 2002 Jessie ran a ceramics practice, focused on functional, small batch production porcelain. Jessie hand slip-cast a series of vases and vessels, in minimal, sculptural forms. The work was highly finished with graphic surface qualities, using inlay, slips and glaze to create texture, pattern and subtle tones. Jessie's work was sold internationally at galleries and design stores across the UK as well as America and Japan. Later work at the Royal College of Art was more focused on surface pattern, learning print skills and developing rich multi-layered imagery, working on both large scale tiles and on paper. Between 2004 - 2008 Jessie worked on collections of screen-prints alongside teaching ceramics at BA level and was subsequently the project manager for Hidden Art Cornwall, supporting designer-makers in Cornwall. Her early career was supported with funding from The Crafts Council and The Queen Elizabeth Scholarship Trust and Arts Council South West.\n\nJessie studied on the MA Ceramics at The Royal College of Art from 2002 - 2004 and the BA Wood, Metal, Plastics, Ceramics at Brighton University 1992 - 1996."
+        }
+      ]
+    },
+    "blog": {
+      "id": "blog",
+      "type": "blog",
+      "title": "blog",
+      "intro": ""
+    },
+    "contact": {
+      "id": "contact",
+      "type": "contact",
+      "title": "contact",
+      "intro": ""
+    }
+  },
+  "posts": [
+    {
+      "id": "print-and-stitch-collages",
+      "slug": "print-and-stitch-collages",
+      "title": "PRINT AND STITCH COLLAGES",
+      "date": "2024-12-19",
+      "body": "During 2024 I re-looked at old prints, cutting up and collaging, then stitching into the collages to add texture, contrast and definition.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1734611776958-LF8QPR26DIQ5R9TA4MG6/IMG_8520+copy.jpg",
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1734611792450-6DL01AUYJXF135YUHSRM/IMG_8498+copy.jpg",
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1734611827615-UKEBW37DSOF66HM5YVOW/IMG_8299+copy.jpg"
+      ],
+      "tags": [
+        "Collage",
+        "New Work"
+      ]
+    },
+    {
+      "id": "new-construction-for-porthkrow",
+      "slug": "new-construction-for-porthkrow",
+      "title": "NEW CONSTRUCTION FOR PORTHKROW",
+      "date": "2023-03-10",
+      "body": "I have completed a new bespoke construction piece for the little cabin in our garden.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/17e1e17a-539c-4659-ad63-4f78e6c57777/Construction+5.jpg"
+      ],
+      "tags": [
+        "New Work"
+      ]
+    },
+    {
+      "id": "window-installation",
+      "slug": "window-installation",
+      "title": "WINDOW INSTALLATION",
+      "date": "2021-02-22",
+      "body": "Time has been strange this past year. It was 2019 that I made this large scale window installation for Grays Wharf, yet it feels only recently. It was great fun printing a series of green panels, each 50 x 50cm, in varied line widths, tones and patterns. I would love the challenge of more large scale work, as pattern is so different when it surrounds you.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1614008541353-IUN8L02CSP497H2W7P45/GR_Window%2Bcopy.jpg"
+      ],
+      "tags": [
+        "Screen Printing"
+      ]
+    },
+    {
+      "id": "drypoint-experiments",
+      "slug": "drypoint-experiments",
+      "title": "DRYPOINT EXPERIMENTS",
+      "date": "2021-02-22",
+      "body": "It is over a year ago now that I enjoyed a one day drypoint course at John Howard Print Studios. Like for many, the last year has been pretty disrupted and for many reasons non-productive. I’m really looking forward to developing some drypoint prints in 2021.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1614007066930-K7HGRQA8LNMZTH9G1E4N/JessieHigginson_Framework1_LR.jpg"
+      ],
+      "tags": [
+        "Drawing",
+        "New Work",
+        "Drypoint"
+      ]
+    },
+    {
+      "id": "colour-interplay",
+      "slug": "colour-interplay",
+      "title": "COLOUR INTERPLAY",
+      "date": "2019-09-19",
+      "body": "I am working on a series of screen-prints on board. Each piece is a one-off print. The composition is built up through multiple layers, slowly evolving an interplay of colour, pattern and tone.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1568929348828-1M8OE4FG1IQWM9PIBEA4/Interplay1_sectionLR.jpg"
+      ],
+      "tags": [
+        "Screen Printing",
+        "New Work"
+      ]
+    },
+    {
+      "id": "collage-drawings",
+      "slug": "collage-drawings",
+      "title": "COLLAGE DRAWINGS",
+      "date": "2019-05-02",
+      "body": "Some small scale collages, prepatory work for a new group of screen-prints this summer.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1556827597412-CYLJQ1H1BR0Z983X8D1Z/Collages5_january19.jpg"
+      ],
+      "tags": [
+        "Screen Printing",
+        "New Work",
+        "Drawing",
+        "Collage"
+      ]
+    },
+    {
+      "id": "line-work",
+      "slug": "line-work",
+      "title": "LINE WORK",
+      "date": "2018-10-17",
+      "body": "I have been working on hand drawn collages (80 x 80cm), preparatory work for large scale screen-printed collages on board. Lot’s of lines……..",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1539804113291-W59XJ9N1F5PB8AQOAEDJ/weave+collage.jpg"
+      ],
+      "tags": [
+        "Drawing",
+        "Collage",
+        "Screen Printing"
+      ]
+    },
+    {
+      "id": "drawings-for-new-screen-prints",
+      "slug": "drawings-for-new-screen-prints",
+      "title": "DRAWINGS FOR NEW SCREEN-PRINTS",
+      "date": "2018-09-30",
+      "body": "I have been working on a series of drawings and quick collages as preparatory work for some new screen prints. I plan to make some prints in small editions this autumn. I am enjoying exploring the interconnected languages of line, composition, colour, texture and 3 dimensional space within the picture plane.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1538316740647-U8CZRSLLGF6GLM886XII/Drawings2_squaresSept18.jpg"
+      ],
+      "tags": [
+        "Drawing",
+        "Collage",
+        "Screen Printing"
+      ]
+    },
+    {
+      "id": "new-studio-and-collages",
+      "slug": "new-studio-and-collages",
+      "title": "NEW STUDIO AND COLLAGES",
+      "date": "2018-09-13",
+      "body": "I moved into a wonderful new studio in April 2018 at Grays Wharf, Penryn. There are 9 studios, home to a mixture of painters, photographers, ceramicists and illustrators.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/301a7b2e-ef81-4482-ba92-e1be7b1088cb/JessieHigginson_studio4.4.jpg"
+      ],
+      "tags": [
+        "Collage",
+        "Abstract Painting",
+        "Screen Printing",
+        "New Work",
+        "Drawing"
+      ]
+    },
+    {
+      "id": "new-screen-prints",
+      "slug": "new-screen-prints",
+      "title": "NEW SCREEN PRINTS",
+      "date": "2017-12-12",
+      "body": "I have finished a new group of experimental screen prints. Each is unique within the group. The prints have multiple printed layers exploring overprinting, transparency and colour relationships. They are exploratory work, developing a way of working and thinking through making. Plans for the new year will be more printing, for use in collage combined with painting, working on paper and board.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1513168551121-PKFZOWRF77OWN8AKMSRV/Blog_image2_small.jpg"
+      ],
+      "tags": [
+        "New Work",
+        "Screen Printing"
+      ]
+    },
+    {
+      "id": "colour",
+      "slug": "colour",
+      "title": "COLOUR",
+      "date": "2017-09-25",
+      "body": "I have been mixing colours for printing this week, it's lovely having a wall of colour in my workspace.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1506368715742-PRCDTOSH2KYH7HEA00OX/Ink_colours.jpg"
+      ],
+      "tags": [
+        "Screen Printing"
+      ]
+    },
+    {
+      "id": "abstract-painting",
+      "slug": "abstract-painting",
+      "title": "ABSTRACT PAINTING",
+      "date": "2017-07-17",
+      "body": "I spent a wonderful week on the 'Abstract Painting, Falmouth school of Art Intensive' at Falmouth University, earlier this month. I was exploring combining collage with paint. I took along some imagery I had printed from my drawings, and worked these into a composition with painted areas. I plan to develop this further in 2018, working with printed collage and paint on board.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1515237815323-4AKZ9O0EEYSTEKLP58P5/Blog_image2_LR.jpg"
+      ],
+      "tags": [
+        "Collage",
+        "New Work",
+        "Abstract Painting"
+      ]
+    },
+    {
+      "id": "acetates-at-the-ready",
+      "slug": "acetates-at-the-ready",
+      "title": "ACETATES AT THE READY!",
+      "date": "2017-06-15",
+      "body": "After 6 months of pens, ink, scalpel and glue, I have now scanned all my collages and drawings. The images have then been printed onto acetate ready to be transferred to screens for screen-printing.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1497559530497-XEJASLOQKQEW33FH60C1/Screen-print+acetates"
+      ],
+      "tags": [
+        "Drawing",
+        "Collage"
+      ]
+    },
+    {
+      "id": "new-collages",
+      "slug": "new-collages",
+      "title": "NEW COLLAGES",
+      "date": "2017-03-23",
+      "body": "Over the last month I have been working on a series of collages to transfer to screens for screen-printing.",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1490306024668-WRTM4MN2576Z17T2MR3A/image-asset.jpeg"
+      ],
+      "tags": [
+        "Collage"
+      ]
+    },
+    {
+      "id": "drawings-for-new-work",
+      "slug": "drawings-for-new-work",
+      "title": "DRAWINGS FOR NEW WORK",
+      "date": "2017-02-06",
+      "body": "I have started work on a new body of screen prints. After a long break from making, my children are now all at school, so I am excited to be drawing again and getting back into my creative practice. Can't wait to get printing, watch this space............",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1488194779101-PF0NK3RVSAZTHUHL67GG/drawingLR.jpg"
+      ],
+      "tags": [
+        "Drawing",
+        "New Work"
+      ]
+    },
+    {
+      "id": "giant-woven-lampshade-2",
+      "slug": "giant-woven-lampshade-2",
+      "title": "GIANT WOVEN LAMPSHADE 2",
+      "date": "2016-12-01",
+      "body": "I just couldn't live with the wonkiness........ so embarked on a second giant woven lampshade. With more help from Sara at NatureSparks, this one has a better shape. I used cane and wool again, mixing up different weaves and cane diameter to create texture. It gives off crazy light patterns when it's dark. I don't plan on a third giant lampshade, we have no more space......",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1488194826256-K5OKWMZYLJXZECS5HV0E/2ns_lampshadeLR.jpg"
+      ],
+      "tags": [
+        "New Work",
+        "Woven Lampshade"
+      ]
+    },
+    {
+      "id": "studio-space-ready-to-go",
+      "slug": "studio-space-ready-to-go",
+      "title": "STUDIO SPACE READY TO GO!",
+      "date": "2016-10-14",
+      "body": "After many months of renovations my studio space is now ready for action!",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1488194880225-9QZERVAHY9FNJB6DM2C4/workshopLR.jpg"
+      ],
+      "tags": [
+        "Printmaking"
+      ]
+    },
+    {
+      "id": "giant-woven-lampshade",
+      "slug": "giant-woven-lampshade",
+      "title": "GIANT WOVEN LAMPSHADE",
+      "date": "2016-09-16",
+      "body": "After a weekend basket making course with the lovely Sara At NatureSparks, I felt the need to experiment with making a giant lampshade. The result is approx 80x90cm, woven cane and wool, a bit wonky, but it's a prototype.......",
+      "images": [
+        "https://images.squarespace-cdn.com/content/v1/58924553579fb30271eae5af/1488194907221-YP364IRRWPVF66U6X2L2/1st_lampshadeLR.jpg"
+      ],
+      "tags": [
+        "New Work",
+        "Woven Lampshade"
+      ]
+    }
+  ]
+}

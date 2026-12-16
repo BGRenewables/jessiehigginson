@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Jessie Higginson</title>
+<script>
+  // Sends old Squarespace-style addresses (e.g. /constructions or /blog/2021/2/22/window-installation)
+  // to the matching page of this site, e.g. /#/constructions or /#/blog/window-installation.
+  (function () {
+    var known = ['current-work','constructions','currentscreenprints','commissions','printmakingrca','new-page-2',
+      'ceramicswhiteware','ceramicsearly-work-1','higgbunn-1','about-1','blog','contact'];
+    var parts = location.pathname.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
+    var prefix = '';
+    // On a GitHub "project" site the address starts with /<repository-name>/ – keep it.
+    if (/\.github\.io$/.test(location.hostname) && parts.length && known.indexOf(parts[0]) < 0) prefix = '/' + parts.shift();
+    var hash = '#/';
+    if (parts[0] === 'blog' && parts.length > 1) hash = '#/blog/' + parts[parts.length - 1];
+    else if (parts[0]) hash = '#/' + parts[0];
+    location.replace(prefix + '/' + hash);
+  })();
+</script></head><body></body></html>
