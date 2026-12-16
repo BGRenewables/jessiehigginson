@@ -1,0 +1,41 @@
+name: Publish site
+
+# Publishes the site to GitHub Pages whenever anything changes, and stamps the
+# style and script links with a fresh version so browsers always load the newest files.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Import images into the repo"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stamp version on style and script links
+        run: |
+          V=$(git rev-parse --short HEAD)
+          sed -i -E "s#(assets/(style\.css|site\.js))(\?v=[^\"]*)?#\1?v=$V#g" index.html
+          sed -i -E "s#admin\.js(\?v=[^\"]*)?#admin.js?v=$V#g" admin/index.html
+          grep -n "?v=" index.html admin/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
