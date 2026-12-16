@@ -18,7 +18,7 @@ button{font:inherit;cursor:pointer}
 .site-title{font-size:clamp(22px,2.6vw,30px);font-weight:400;letter-spacing:.02em;text-transform:uppercase;color:var(--accent);text-decoration:none;margin:0;line-height:1.1}
 .nav{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;letter-spacing:.03em}
 .nav>li{position:relative}
-.nav a,.nav .nav-parent{color:var(--muted);text-decoration:none;background:none;border:0;padding:6px 0;transition:color .2s}
+.nav a,.nav .nav-parent{display:inline-block;margin:0;font:inherit;line-height:1.7;letter-spacing:inherit;vertical-align:baseline;color:var(--muted);text-decoration:none;background:none;border:0;padding:6px 0;transition:color .2s}
 .nav a:hover,.nav .nav-parent:hover,.nav a.active,.nav .nav-parent.active{color:var(--accent)}
 .nav .sub{position:absolute;top:100%;left:-16px;min-width:230px;list-style:none;margin:0;padding:12px 16px;background:var(--bg);box-shadow:0 10px 30px rgba(0,0,0,.08);opacity:0;visibility:hidden;transform:translateY(6px);transition:all .2s}
 .nav li:hover>.sub,.nav li.open>.sub{opacity:1;visibility:visible;transform:none}
